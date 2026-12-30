@@ -1,5 +1,13 @@
 # DataHelix - Landing Zone AWS multi-comptes
 
+![AWS](https://img.shields.io/badge/AWS-Lab-FF9900)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-IaC-844FBA)
+![IAM](https://img.shields.io/badge/IAM-Access_Control-blue)
+![CloudTrail](https://img.shields.io/badge/AWS-CloudTrail-FF9900)
+![S3](https://img.shields.io/badge/AWS-S3-569A31)
+![Checkov](https://img.shields.io/badge/Checkov-IaC_Security-green)
+![Trivy](https://img.shields.io/badge/Trivy-Security_Scanning-1904DA)
+
 Projet de Cloud Security et DevSecOps réalisé sur Ubuntu avec **MiniStack**, **OpenTofu**, **AWS CLI**, **Python**, **Checkov** et **Trivy**.
 
 L'objectif est de construire une Landing Zone AWS simulée, de séparer les environnements, de centraliser les événements de sécurité et de vérifier les configurations par du code et des tests.
